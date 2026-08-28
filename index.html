@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shady Nasser Ali El-Dawy - Senior Backend Software Engineer portfolio. Ruby on Rails, Node.js, NestJS, APIs, and SaaS.">
+    <title>Shady Nasser | Backend Software Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0f172a;
+            --surface: #111827;
+            --card: #1e293b;
+            --text: #e2e8f0;
+            --muted: #94a3b8;
+            --accent: #38bdf8;
+            --accent-2: #818cf8;
+            --border: #334155;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: Inter, system-ui, sans-serif;
+            background: radial-gradient(circle at top, #1e293b 0%, var(--bg) 45%);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+
+        .container {
+            width: min(1100px, 92%);
+            margin: 0 auto;
+            padding: 48px 0 72px;
+        }
+
+        .hero {
+            padding: 56px 0 40px;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 6px 12px;
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            color: var(--muted);
+            font-size: 0.85rem;
+            margin-bottom: 18px;
+        }
+
+        h1 {
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            line-height: 1.1;
+            margin-bottom: 12px;
+        }
+
+        .subtitle {
+            font-size: 1.15rem;
+            color: var(--muted);
+            max-width: 720px;
+            margin-bottom: 24px;
+        }
+
+        .cta-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 28px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 16px;
+            border-radius: 10px;
+            border: 1px solid var(--border);
+            background: var(--card);
+            color: var(--text);
+            font-weight: 500;
+        }
+
+        .btn.primary {
+            background: linear-gradient(135deg, var(--accent), var(--accent-2));
+            border: none;
+            color: #0f172a;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        section { margin-top: 48px; }
+
+        .section-title {
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--muted);
+            margin-bottom: 16px;
+        }
+
+        .card {
+            background: rgba(30, 41, 59, 0.75);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 22px;
+        }
+
+        .card h3 {
+            font-size: 1.05rem;
+            margin-bottom: 8px;
+        }
+
+        .card p, .card li {
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+
+        .card ul {
+            margin-top: 10px;
+            padding-left: 18px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill {
+            padding: 8px 12px;
+            border-radius: 999px;
+            background: var(--card);
+            border: 1px solid var(--border);
+            color: var(--text);
+            font-size: 0.9rem;
+        }
+
+        .timeline-item + .timeline-item { margin-top: 18px; }
+
+        .meta {
+            color: var(--accent);
+            font-size: 0.85rem;
+            margin-bottom: 6px;
+        }
+
+        .contact-list {
+            display: grid;
+            gap: 10px;
+        }
+
+        footer {
+            margin-top: 56px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="hero">
+            <div class="badge">Alexandria, Egypt · Open to opportunities</div>
+            <h1>Shady Nasser Ali El-Dawy</h1>
+            <p class="subtitle">
+                Senior Backend Software Engineer with 8+ years building production SaaS platforms,
+                APIs, and cloud-backed systems. Specialized in Ruby on Rails, Node.js, and NestJS.
+            </p>
+            <div class="cta-row">
+                <a class="btn primary" href="mailto:ShadyElDawy96@gmail.com">Email Me</a>
+                <a class="btn" href="https://www.linkedin.com/in/shady-eldawy-636a441b3/" target="_blank" rel="noopener">LinkedIn</a>
+                <a class="btn" href="https://github.com/ShadyElDawy" target="_blank" rel="noopener">GitHub</a>
+            </div>
+        </header>
+
+        <section>
+            <div class="section-title">About</div>
+            <div class="card">
+                <p>
+                    I design and deliver scalable backend systems for enterprise and consumer products,
+                    with experience across construction SaaS, mobility, payments, and marketplace platforms.
+                    I focus on clean APIs, reliable deployments, and close collaboration with product,
+                    web, and mobile teams.
+                </p>
+            </div>
+        </section>
+
+        <section>
+            <div class="section-title">Core Skills</div>
+            <div class="skills">
+                <span class="skill">Ruby on Rails</span>
+                <span class="skill">Node.js</span>
+                <span class="skill">NestJS</span>
+                <span class="skill">PostgreSQL</span>
+                <span class="skill">REST APIs</span>
+                <span class="skill">GraphQL</span>
+                <span class="skill">RabbitMQ</span>
+                <span class="skill">WebSockets</span>
+                <span class="skill">AWS</span>
+                <span class="skill">Docker</span>
+                <span class="skill">Microservices</span>
+                <span class="skill">TDD</span>
+                <span class="skill">Laravel</span>
+                <span class="skill">React.js</span>
+            </div>
+        </section>
+
+        <section>
+            <div class="section-title">Experience</div>
+            <div class="grid">
+                <div class="card timeline-item">
+                    <div class="meta">Jun 2024 - Present · PlanRadar</div>
+                    <h3>Senior Software Engineer</h3>
+                    <p>Enterprise construction and real estate SaaS.</p>
+                    <ul>
+                        <li>Ruby on Rails APIs and PostgreSQL for project workflows</li>
+                        <li>Defect tracking, task management, and real-time collaboration</li>
+                        <li>Docker on AWS with TDD and production releases</li>
+                    </ul>
+                </div>
+                <div class="card timeline-item">
+                    <div class="meta">Jan 2023 - May 2024 · Carwah</div>
+                    <h3>Backend Software Engineer</h3>
+                    <p>Car rental platform with mobile and web clients.</p>
+                    <ul>
+                        <li>Wallet, installment, and payment gateway integrations</li>
+                        <li>Microservices with GraphQL and RabbitMQ</li>
+                        <li>Booking automation and async processing</li>
+                    </ul>
+                </div>
+                <div class="card timeline-item">
+                    <div class="meta">Mar 2022 - Jan 2023 · Joe13</div>
+                    <h3>Backend Software Engineer</h3>
+                    <p>Client-facing SaaS products and internal platforms.</p>
+                    <ul>
+                        <li>Backend services for Elite Academy and Joe MI</li>
+                        <li>Subscriptions, scheduling, billing, and reporting</li>
+                        <li>API performance and deployment automation</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="section-title">Selected Projects</div>
+            <div class="grid">
+                <div class="card">
+                    <h3>PlanRadar</h3>
+                    <p>Construction management platform used by enterprise teams worldwide.</p>
+                </div>
+                <div class="card">
+                    <h3>Carwah</h3>
+                    <p>Multi-market car rental platform with payments and booking automation.</p>
+                </div>
+                <div class="card">
+                    <h3>Elite Academy</h3>
+                    <p>Sports academy platform with subscriptions, scheduling, and billing.</p>
+                </div>
+                <div class="card">
+                    <h3>Vast-Menu</h3>
+                    <p>Multi-branch food ordering backend with chat and notifications.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="section-title">Contact</div>
+            <div class="card contact-list">
+                <div>Email: <a href="mailto:ShadyElDawy96@gmail.com">ShadyElDawy96@gmail.com</a></div>
+                <div>Phone: +201011122821</div>
+                <div>LinkedIn: <a href="https://www.linkedin.com/in/shady-eldawy-636a441b3/" target="_blank" rel="noopener">shady-eldawy</a></div>
+                <div>GitHub: <a href="https://github.com/ShadyElDawy" target="_blank" rel="noopener">ShadyElDawy</a></div>
+            </div>
+        </section>
+
+        <footer>
+            © 2026 Shady Nasser Ali El-Dawy
+        </footer>
+    </div>
+</body>
+</html>
